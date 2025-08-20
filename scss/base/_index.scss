@@ -1,0 +1,59 @@
+
+// меню 
+.header_nav .menu-item-has-children {
+	display: flex;
+	flex-flow: row wrap;
+	align-items: center;
+	gap: 10px;
+	position: relative;
+
+	&:hover:after {
+		pointer-events: all;
+	}
+
+	&::after {
+		content: '';
+		position: absolute;
+		left: 0;
+		top: 100%;
+		background: transparent;
+		width: 100%;
+		height: 40px;
+		pointer-events: none;
+	}
+}
+
+.header_nav .menu-item-has-children .sub_menu_btn {
+	display: block;
+	width: 15px;
+	height: 8px;
+	background: url(../images/sub_menu.svg) no-repeat center;
+	margin-top: 2px;
+}
+
+.header_nav .sub-menu {
+	position: absolute;
+	top: 45px;
+	left: -15px;
+
+	display: flex;
+	flex-flow: column;
+	justify-content: flex-start;
+	align-items: flex-start;
+	gap: 10px;
+
+	padding: 20px;
+	border-radius: 10px;
+	background: var(--bel);
+
+	z-index: 5;
+	min-width: 210px;
+	visibility: hidden;
+	opacity: 0;
+	border-radius: 20px;
+
+	li {
+		width: max-content;
+		max-width: 330px;
+	}
+}

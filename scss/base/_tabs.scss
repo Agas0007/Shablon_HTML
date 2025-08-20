@@ -1,0 +1,48 @@
+.tabs_catalog {
+	@include card-grid(4, 40px);
+	margin: 0 0 20px;
+}
+
+.catalog_nav_tab {
+	@include flex;
+	height: 65px;
+
+	font-family: var(--font-family);
+	font-weight: 500;
+	font-size: 18px;
+	text-transform: uppercase;
+	color: var(--temn);
+
+	border: 1px solid var(--temn);
+	border-radius: 30px;
+	padding: 20px 40px;
+	transition: all .4s ease-out;
+
+	&:hover {
+		background: var(--k-s);
+		color: var(--svet);
+	}
+
+	&:last-child {
+		margin: 0;
+	}
+}
+
+.catalog_nav_tab.active {
+	backdrop-filter: blur(60px);
+	background: var(--k-s);
+	color: var(--svet);
+}
+
+.catalog_tab {
+	overflow: hidden;
+	display: none;
+	opacity: 0;
+	transition: all .4s ease-out;
+}
+
+.catalog_tab.active {
+	display: block;
+	height: auto;
+	opacity: 1;
+}

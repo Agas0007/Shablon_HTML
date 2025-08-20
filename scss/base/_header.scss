@@ -1,0 +1,26 @@
+#header {
+	display: flex;
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	--tw-text-opacity: 1;
+	margin: 0 auto;
+	transform: translateY(0px);
+	z-index: 30;
+	will-change: transform;
+	transition: transform 0.5s linear;
+}
+
+#header.scrolled {
+	transform: translateY(calc(-100% - 40px));
+	padding: 10px 0;
+	box-shadow: 0 2px 10px 0 rgba(82, 102, 172, .2);
+}
+
+#header.scrolling-up {
+	transform: translateY(0);
+	padding: 10px 0;
+	height: auto;
+	box-shadow: 0 2px 10px 0 rgba(82, 102, 172, .2);
+}
